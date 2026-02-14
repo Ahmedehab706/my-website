@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Website</title>
+    <meta name="description" content="Starter page for my personal website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand">My Website</h1>
+        <nav aria-label="Main Navigation">
+          <ul class="nav">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-content">
+          <h2>Welcome to My Website</h2>
+          <p>
+            A starter page for my personal site. Share what you want to build
+            and I’ll tailor it.
+          </p>
+          <div class="cta-group">
+            <button id="startBtn" class="btn primary">Get Started</button>
+            <a class="btn secondary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h3>Projects</h3>
+          <div class="grid">
+            <div class="card">
+              <h4>Clean Structure</h4>
+              <p>Organized HTML/CSS/JS for a quick personal start.</p>
+            </div>
+            <div class="card">
+              <h4>Responsive Design</h4>
+              <p>Looks great across devices and screen sizes.</p>
+            </div>
+            <div class="card">
+              <h4>Portfolio-Ready</h4>
+              <p>Easy to expand with pages and components.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h3>Skills</h3>
+          <ul class="skills" aria-label="List of skills">
+            <li class="badge">HTML</li>
+            <li class="badge">CSS</li>
+            <li class="badge">JavaScript</li>
+            <li class="badge">React</li>
+            <li class="badge">Node.js</li>
+            <li class="badge">Python</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience" class="section muted">
+        <div class="container">
+          <h3>Experience</h3>
+          <div class="timeline" aria-label="Experience timeline">
+            <div class="timeline-item">
+              <div class="timeline-meta">2024 — Present</div>
+              <div class="timeline-content">
+                <strong>Frontend Developer</strong>
+                <p>Building responsive interfaces and reusable components.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-meta">2022 — 2024</div>
+              <div class="timeline-content">
+                <strong>Web Developer</strong>
+                <p>Developed personal projects and maintained small websites.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section muted">
+        <div class="container">
+          <h3>About Me</h3>
+          <p>
+            Use this section to introduce yourself: background, skills, goals,
+            and what you’re building. I’ll adapt the structure to your specs.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h3>Contact</h3>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="How can I help?" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="formStatus" class="form-status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© 2026 — My Personal Site</small>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
